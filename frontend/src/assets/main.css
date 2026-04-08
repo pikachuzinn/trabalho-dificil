@@ -1,0 +1,4 @@
+/* Reset handled in App.vue global styles */
+#app {
+  min-height: 100vh;
+}
